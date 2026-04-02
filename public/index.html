@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Antigravity AI</h2>
+            </div>
+            <div class="chat-history-list">
+                <button class="history-item active">
+                    <span class="icon">💬</span> Now
+                </button>
+            </div>
+            <div class="sidebar-footer">
+                <button class="new-chat-btn">
+                    <span class="plus-icon">+</span> New Chat
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-main">
+            <!-- Header -->
+            <header class="chat-header">
+                <div class="model-selector">
+                    <span>Gemini 1.5 Pro</span>
+                </div>
+            </header>
+
+            <!-- Messages -->
+            <div class="chat-container" id="chat-container">
+                <div class="welcome-screen">
+                    <div class="ai-avatar-large">✨</div>
+                    <h1>How can I help you today?</h1>
+                    <p class="subtitle">Ask me anything or use a suggestion below.</p>
+                </div>
+                <!-- Chat messages will be appended here -->
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-container">
+                <form id="chat-form" class="input-wrapper">
+                    <input type="text" id="message-input" placeholder="Message AI Assistant..." autocomplete="off">
+                    <button type="submit" id="send-btn" disabled>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+                <div class="footer-text">AI can make mistakes. Verify important information.</div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
